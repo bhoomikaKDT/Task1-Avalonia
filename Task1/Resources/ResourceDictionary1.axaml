@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:controls="clr-namespace:Task1">
+  <DataTemplate x:Key="FirstControlTemplate">
+<controls:UserControl1/>
+</DataTemplate>
+ 
+    <DataTemplate x:Key="SecondControlTemplate">
+<controls:UserControl2/>
+</DataTemplate>
+ 
+    <DataTemplate x:Key="ThirdControlTemplate">
+<controls:UserControl3/>
+</DataTemplate>
+ 
+    <DataTemplate x:Key="FourthControlTemplate">
+<controls:UserControl4/>
+</DataTemplate>
+              
+  <!-- Add Resources Here -->
+</ResourceDictionary>

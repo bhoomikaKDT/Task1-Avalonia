@@ -1,0 +1,59 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+			 xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+			 mc:Ignorable="d" d:DesignWidth="299" d:DesignHeight="167"
+			 x:Class="Task1.BaseControl">
+
+	<Grid Background="#1A3528">
+		<StackPanel
+		Spacing="8"
+		Margin="16 36">
+			<StackPanel
+			Orientation="Horizontal"
+			HorizontalAlignment="Center"
+			Spacing="4">
+				<TextBlock
+				Text="1900"
+				Foreground="#FFFFFF"
+				FontSize="28"
+				FontStyle="Normal"
+				FontFamily="Bebas Neue"
+				HorizontalAlignment="Center"
+				VerticalAlignment="Center"
+				FontWeight="Bold"/>
+
+				<TextBlock
+				Text="MV"
+				Foreground="#FFFFFF"
+				FontSize="18"
+				FontStyle="Normal"
+				FontFamily="MultiDisplay"
+				HorizontalAlignment="Center"
+				VerticalAlignment="Center" />
+			</StackPanel>
+
+			<Viewbox Stretch="Uniform"
+					 HorizontalAlignment="Stretch"
+					 VerticalAlignment="Center">
+
+				<ProgressBar
+				Value="20"
+				Minimum="0" Maximum="100"
+				Height="8"
+				Width="267"
+				Background="#004D26"
+				Foreground="#FF6B00"
+				BorderThickness="1"
+				Margin="20,0,20,0"/>
+			</Viewbox>
+
+			<Image
+			Source="avares://Task1/Assets/Vector (1).png"
+			Width="146" Height="35"
+			VerticalAlignment="Bottom"
+			Margin="0,0,0,30"
+			HorizontalAlignment="Center"/>
+		</StackPanel>
+	</Grid>
+</UserControl>
